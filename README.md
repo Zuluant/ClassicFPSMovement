@@ -15,8 +15,9 @@ to any Unreal Engine character:
 - **Surfing**: slide along steep slopes without losing speed.
 - **Presets**: Classic, Arcade and Realistic, each applied with one click.
 - **Debug speedometer HUD** for tuning and capturing footage.
-- **Ready-to-play demo**: a character, a Game Mode and a test map with a long straight, ramps,
-  gaps, height tests and surf ramps.
+- **Ready-to-play demo**: a character, a Game Mode and a test map with a showcase course (run-up,
+  gap jumps, a kicker ramp, a crouch-jump ledge and a chain of surf ramps) plus separate test areas:
+  a long straight, ramps, gaps, height tests and surf ramps.
 
 Everything is a single C++ component, `Classic FPS Movement Component`. It is a subclass of the
 standard Character Movement Component, so collision, crouching, stepping, slopes, root motion and
@@ -422,4 +423,4 @@ In the Content Browser, open settings (gear icon) → **Show Plugin Content**.
 
 ---
 
-Classic FPS Movement · Copyright (c) 2026 SELLER_NAME. All Rights Reserved.
+Classic FPS Movement · Copyright (c) 2026 Vadik Dev. All Rights Reserved.
